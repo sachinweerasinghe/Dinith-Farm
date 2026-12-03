@@ -1,0 +1,20 @@
+DINITH FARM - MEAT DISTRIBUTION : INSTALLING ON A NEW WINDOWS PC
+=================================================================
+
+1. Copy this whole "DinithFarmApp" folder to   C:\DinithFarmApp
+   (do NOT put it in "Program Files" - Windows blocks saving data there)
+
+2. Double-click   Setup_and_Install.bat
+   - needs internet the first time (it downloads Python 3.12 if missing, and the app's libraries)
+   - when it says "Setup complete!", press any key
+
+3. Double-click the new Desktop icon   "Dinith Farm Distribution"
+
+4. Log in with   username: admin    password: 1234
+   then change the password in  Settings > Account & Backup > Account Security
+
+Bringing data from the old PC:
+   On the old PC: Backup Now (left menu) or Settings > Account & Backup > Backup Database Now  -> save to a USB drive
+   On this PC:    Settings > Account & Backup > Restore Data from Backup File (.db)  and pick that file.
+
+If the app ever does not start, look in  C:\DinithFarmApp\logs\error.log

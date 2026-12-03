@@ -1,0 +1,6 @@
+# Dinith Farm - Meat Distribution: third-party Python packages
+# (everything else the app uses - tkinter, sqlite3, hashlib, zipfile, csv, ... - is built into Python)
+# Versions are the ones the app was tested with.  Install:  python -m pip install -r requirements.txt
+customtkinter==6.0.0     # the whole user interface (pulls in darkdetect, packaging)
+openpyxl==3.1.5          # Excel (.xlsx) reports and exports (pulls in et-xmlfile)
+reportlab==5.1.0         # PDF bills, loading / unload sheets, payslips (pulls in pillow, charset-normalizer)
